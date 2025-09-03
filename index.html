@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Portfolio</title>
+
+  <style>
+
+    /* Basic Reset */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      line-height: 1.6;
+
+      background: #f4f4f9;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: #333;
+
+      color: #fff;
+
+      padding: 20px 0;
+
+      text-align: center;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    header nav a {
+
+      color: #fff;
+
+      text-decoration: none;
+
+      margin: 0 15px;
+
+      font-weight: bold;
+
+    }
+
+    header nav a:hover {
+
+      color: #00adb5;
+
+    }
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    h1, h2 {
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+    }
+
+    .about, .skills, .projects, .contact {
+
+      background: #fff;
+
+      border-radius: 8px;
+
+      padding: 20px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+      margin-bottom: 40px;
+
+    }
+
+    .skills ul {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      list-style: none;
+
+    }
+
+    .skills ul li {
+
+      background: #00adb5;
+
+      color: white;
+
+      padding: 10px 15px;
+
+      margin: 5px;
+
+      border-radius: 5px;
+
+    }
+
+    .projects .card {
+
+      background: #fafafa;
+
+      padding: 15px;
+
+      border: 1px solid #ddd;
+
+      border-radius: 6px;
+
+      margin: 10px 0;
+
+    }
+
+    .contact form {
+
+      display: flex;
+
+      flex-direction: column;
+
+    }
+
+    .contact input, .contact textarea {
+
+      padding: 10px;
+
+      margin: 10px 0;
+
+      border: 1px solid #ddd;
+
+      border-radius: 5px;
+
+    }
+
+    .contact button {
+
+      background: #00adb5;
+
+      color: white;
+
+      border: none;
+
+      padding: 12px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      font-size: 16px;
+
+    }
+
+    .contact button:hover {
+
+      background: #007b7f;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #333;
+
+      color: #fff;
+
+      margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>My Portfolio</h1>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I am a student passionate about web development, coding, and design. I enjoy learning new technologies and building creative projects.</p>
+
+  </section>
+
+  <section id="skills" class="skills">
+
+    <h2>Skills</h2>
+
+    <ul>
+
+      <li>HTML</li>
+
+      <li>CSS</li>
+
+      <li>JavaScript</li>
+
+      <li>Python</li>
+
+      <li>C++</li>
+
+    </ul>
+
+  </section>
+
+  <section id="projects" class="projects">
+
+    <h2>Projects</h2>
+
+    <div class="card">
+
+      <h3>Project 1</h3>
+
+      <p>A website built using HTML, CSS, and JavaScript.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Project 2</h3>
+
+      <p>A Python program for solving math problems.</p>
+
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="5" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 Student Portfolio. All rights reserved.</p>
+
+  </footer>
+
+  <script>
+
+    // Simple form handler
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
